@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write one short text for make.fun's funniest-error-message bounty."""
+"""Write one short text for make.fun's funniest-error-message bounty.
+
+The destination is MAKEFUN_OUTPUT_DIR, then OUTPUT_DIR, then /output.
+"""
 
 import os
 import sys
